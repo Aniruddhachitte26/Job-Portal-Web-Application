@@ -99,7 +99,10 @@ project-root/
    mkdir images
    ```
 
-4. Update MongoDB connection string in `config/db.js` if needed
+4. Copy `.env.example` to `.env` and set `MONGO_URI` to your MongoDB connection string:
+   ```
+   cp .env.example .env
+   ```
 
 5. Start the backend server:
    ```
@@ -210,7 +213,7 @@ The application uses Redux for state management with the following stores:
 ## Troubleshooting
 
 ### Common Issues
-- If the backend server fails to connect to MongoDB, verify your connection string in `config/db.js`
+- If the backend server fails to connect to MongoDB, verify `MONGO_URI` in `backend/.env`
 - If image uploads aren't working, ensure the `images` directory exists in the backend root
 - For CORS issues, verify that the backend is properly configured to accept requests from the frontend origin
 
