@@ -136,7 +136,9 @@ project-root/
    mkdir images
    ```
 
-4. Start the backend server:
+4. Copy `.env.example` to `.env` and set `MONGO_URI`
+
+5. Start the backend server:
    ```
    npm run dev
    ```
